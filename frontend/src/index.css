@@ -1,0 +1,107 @@
+:root {
+  --font-body: 'Plus Jakarta Sans', 'Segoe UI', sans-serif;
+  --font-display: 'Inter', 'Segoe UI', sans-serif;
+  --bg-top: #f8fbff;
+  --bg-base: #eef4ff;
+  --bg-glow: rgba(37, 99, 235, 0.18);
+  --bg-glow-secondary: rgba(5, 150, 105, 0.14);
+  --surface: rgba(255, 255, 255, 0.78);
+  --surface-strong: rgba(255, 255, 255, 0.92);
+  --glass-top: rgba(255, 255, 255, 0.28);
+  --glass-bottom: rgba(191, 219, 254, 0.22);
+  --input-bg: rgba(255, 255, 255, 0.88);
+  --border-soft: rgba(15, 23, 42, 0.08);
+  --border-strong: rgba(15, 23, 42, 0.14);
+  --text-primary: #0f172a;
+  --text-secondary: #334155;
+  --text-muted: #475569;
+  --text-dim: #64748b;
+  --brand: #2563eb;
+  --brand-strong: #1d4ed8;
+  --success: #059669;
+  --amber: #f59e0b;
+  --amber-deep: #b45309;
+  --danger: #dc2626;
+
+  font-family: var(--font-body);
+  line-height: 1.5;
+  font-weight: 500;
+  color: var(--text-primary);
+  background: var(--bg-base);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+}
+
+body,
+button,
+input,
+select,
+textarea {
+  font-family: var(--font-body);
+}
+
+button,
+input,
+select,
+textarea {
+  appearance: none;
+}
+
+a {
+  color: inherit;
+}
+
+img,
+svg {
+  display: block;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.theme-dark {
+  --bg-top: #020617;
+  --bg-base: #0f172a;
+  --bg-glow: rgba(37, 99, 235, 0.22);
+  --bg-glow-secondary: rgba(5, 150, 105, 0.18);
+  --surface: rgba(15, 23, 42, 0.72);
+  --surface-strong: rgba(15, 23, 42, 0.9);
+  --glass-top: rgba(255, 255, 255, 0.09);
+  --glass-bottom: rgba(30, 41, 59, 0.48);
+  --input-bg: rgba(2, 6, 23, 0.58);
+  --border-soft: rgba(255, 255, 255, 0.08);
+  --border-strong: rgba(255, 255, 255, 0.16);
+  --text-primary: #f8fafc;
+  --text-secondary: #e2e8f0;
+  --text-muted: #cbd5e1;
+  --text-dim: #94a3b8;
+  --amber-deep: #fbbf24;
+  --danger: #fca5a5;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
