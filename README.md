@@ -22,10 +22,6 @@ Single-page marketing website built with React and Vite for the Credex web devel
 - Moved content into structured data and reusable components so the app is easier to iterate on than the original single-file version
 - Used motion sparingly for emphasis: animated workflow rails, hover states, toast entrance, and chat typing feedback
 
-## Time Spent
-
-Approximately 4 hours including the initial build, full refactor, revision-driven UI improvements, dependency updates, and verification.
-
 ## Run Locally
 
 ```bash
